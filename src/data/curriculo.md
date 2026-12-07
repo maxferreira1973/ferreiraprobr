@@ -6,13 +6,28 @@
 - **LinkedIn:** https://www.linkedin.com/in/maximilianoferreira
 
 ## Perfil
-**Senior Web Analytics & Marketing Intelligence | GA4 | GTM | BI de Mídia | Instrutor de TI Certificado | 36 anos de Experiência Técnica + Pedagógica**
+Trabalho há mais de 15 anos com Web Analytics e BI de mídia, estruturando a mensuração digital de ponta a ponta: do plano de tracking à análise que orienta o investimento.
 
-**Analytics Sênior (15+ anos recentes):** Líder em Web Analytics e BI de Mídia (choreograph, DAVID). Governança de dados, GA4/GTM, dashboards Power BI com +30% conversão. Stack: Consent Mode, Supermetrics, BigQuery.
+Hoje, na Sorte Online, cuido da mensuração de produto e mídia em GA4 e GTM. Os funis de conversão que implementei para bolões e apostas individuais elevaram as taxas de conversão em mais de 15%. Também participo da implementação de Marketing Mix Modeling com GA360.
 
-**Educador Técnico (16 anos + formação contínua):** Professor/Instrutor de Informática (Ensino Fundamental/Médio/Técnico/Cursos Livres, 1990-2004). Especialista em didática para lógica de programação, MS Office, Visual Basic/Delphi/Pascal. **Hoje:** Capacitação de equipes em GA4/GTM/Power BI.
+Aplico IA generativa à rotina de analytics: uso o Claude, da Anthropic, para gerir tarefas no JIRA, consultar o BigQuery e propor correções no GTM, que reviso antes de publicar. Também conduzi a adaptação da relatoria de dados ao framework Storytelling with Data, aplicado via RAG com o brand guide da empresa, usando ferramentas de IA como o Claude Code. Os relatórios executivos passaram a começar pela conclusão e a terminar com a ação.
 
-**Diferencial único:** Conecto **dados avançados** com **ensino prático** — ideal para **Lead Analytics**, **Instrutor TI Sênior** ou **Consultor Martech/Educação Tech**.
+Na choreograph (WPP), em Lisboa, atuei em governança de dados e consentimento para contas multinacionais, com funis que aumentaram a conversão em mais de 30%. Na DAVID, estruturei e supervisionei o squad de Data Intelligence, apoiando campanhas de performance e branding.
+
+Comecei a carreira como professor de informática, e isso ficou: traduzo dados técnicos em decisões que o time entende e usa, e capacito equipes em GA4, GTM e Power BI.
+
+**O que entrego:**
+
+- Governança de dados e planos de tracking (GA4, GTM, Consent Mode e LGPD)
+- Funis de conversão e otimização (CRO)
+- BI de mídia: ROAS, CPA e dashboards executivos
+- IA generativa aplicada a analytics: Claude Code, prompts estruturados e RAG
+- Integração entre mídia, produto, BI e engenharia de dados
+- Capacitação de equipes
+
+**Stack:** GA4 · GA360 · GTM · BigQuery · Power BI · Looker Studio · Supermetrics · FullStory · JIRA · Claude · Claude Code · Google Ads · Meta Ads
+
+Busco posições de coordenação ou liderança em Web e Digital Analytics.
 
 ## Principais Competências
 - Digital Analytics
