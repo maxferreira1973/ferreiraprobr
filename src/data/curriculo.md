@@ -27,7 +27,7 @@ Comecei a carreira como professor de informática, e isso ficou: traduzo dados t
 
 **Stack:** GA4 · GA360 · GTM · BigQuery · Power BI · Looker Studio · Supermetrics · FullStory · JIRA · Claude · Claude Code · Google Ads · Meta Ads
 
-Busco posições de coordenação ou liderança em Web e Digital Analytics.
+Atuo com foco em coordenação e liderança em Web e Digital Analytics.
 
 ## Principais Competências
 - Digital Analytics
