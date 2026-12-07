@@ -39,6 +39,8 @@ Web analytics de um e-commerce de loterias online, com foco em qualidade de dado
 - Estruturei a coleta de dados no GA4 e no GTM, alinhada ao Consent Mode e às normas de privacidade.
 - Participei da etapa inicial de implementação de Marketing Mix Modeling (MMM) com o fornecedor de GA360.
 - Acompanhei ROAS e CPA das campanhas, consolidando dados multicanal em relatórios executivos para mídia, BI e engenharia de dados.
+- Liderei a resposta a um incidente de segurança em ambiente de nuvem, da contenção à análise de logs, revisão de acessos e criação de runbook e controles preventivos.
+- Daily Comercial com Storytelling de Dados, IA e RAG: liderei a substituição do dashboard em Power BI da reunião diária de alinhamento por uma página narrativa. Os títulos e as leituras são gerados a partir dos números e seguem o framework Storytelling With Data, consultado pelo Claude via RAG junto com o guia de marca. O front-end, o pipeline Snowflake → SharePoint (Python e SQL), a conferência automática com tolerância de 1% e os testes foram desenvolvidos com o Claude Code como par de programação.
 - **Ferramentas:** GA4, GA360, GTM, Consent Mode, Fullstory, Power BI, Looker Studio, Supermetrics, Google Ads, Meta Ads e LinkedIn Ads.
 
 ### choreograph
